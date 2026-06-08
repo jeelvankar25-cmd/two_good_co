@@ -1,0 +1,374 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+*::selection {
+  background-color: #000;
+  color: #fff;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background-color: #f7f7f7;
+}
+
+.circle {
+  width: 10vw;
+  height: 10vw;
+  background-color: #fff;
+  position: fixed;
+  border-radius: 50%;
+  transform: translate(-50%, -50%) scale(0);
+}
+
+nav {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  /* background-color: rgba(233, 45, 45, 0.57); */
+  padding: 1.5vw 2vw;
+  position: fixed;
+  z-index: 999;
+}
+
+.svg-container {
+  /* background-color: lightcoral; */
+  height: 83px;
+  overflow: hidden;
+}
+
+.svg-container svg {
+  display: block;
+}
+
+.nav-part2 {
+  /* background-color: lightblue; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4vw;
+  /* padding: .5vw 0vw; */
+}
+
+.nav-part2 .nav-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4vw;
+}
+
+.nav-part2 .nav-links h4 {
+  font-size: 0.8vw;
+  font-family: Arial, Helvetica, sans-serif;
+  text-transform: uppercase;
+  font-weight: 100;
+}
+
+.nav-part2 .nav-links h4 a {
+  color: #000;
+  text-decoration: none;
+  transition: all ease 0.3s;
+}
+
+.nav-part2 .nav-links h4 a:hover {
+  color: #565555;
+  transition: all ease 0.3s;
+}
+
+.nav-part2 .nav-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4vw;
+  background-color: #fff;
+  padding: 12px 24px;
+  border-radius: 50px;
+}
+
+/* Page 1 */
+#page1 {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  padding: 0vw 2vw;
+  padding-top: 35vh;
+}
+
+#page1 h1 {
+  font-size: 16vw;
+  text-transform: uppercase;
+  font-family: futura;
+  font-weight: 900;
+  line-height: 13.5vw;
+  letter-spacing: -12px;
+}
+
+.video-container {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  margin-top: 1vw;
+}
+
+.video-container .play {
+  width: 6vw;
+  height: 6vw;
+  border-radius: 50%;
+  background-color: #000;
+  color: #fff;
+  font-family: futura;
+  text-transform: uppercase;
+  font-size: 1.2vw;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  scale: 0;
+  z-index: 99;
+}
+
+.video-container video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Page 2 */
+#page2 {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  padding: 0vw 2vw;
+  padding-top: 3vw;
+}
+
+#page2 .elem {
+  width: 32.5%;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background-color: red; */
+}
+
+#page2 .elem .info {
+  position: absolute;
+  width: 65%;
+  height: 7.5vh;
+  border-radius: 50px;
+  /* background-color: red; */
+  z-index: 999;
+  /* top: 50%; */
+  /* left: 50%; */
+  /* transform: translate(-50%,-50%); */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0vw 2vw;
+}
+
+#page2 .elem .info .dot {
+  width: 7px;
+  height: 7px;
+  background-color: #000;
+  border-radius: 50%;
+}
+
+#page2 .elem .info h5 {
+  text-transform: uppercase;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9vw;
+}
+
+#page2 .elem .info h5:nth-child(2) {
+  font-weight: 100 !important;
+}
+
+#page2 .elem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* object-position: center; */
+  scale: 1.1;
+}
+
+/* Page 3 */
+#page3 {
+  width: 100%;
+  min-height: 120vh;
+  position: relative;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  height: 52vh;
+  width: 38vw;
+  /* background-color: red; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.card img {
+  /* width: 70%; */
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 600px) {
+  /* Navbar */
+  nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    /* background-color: rgba(233, 45, 45, 0.57); */
+    padding: 4vw 4vw;
+    position: fixed;
+    z-index: 999;
+  }
+
+  .svg-container {
+    /* background-color: lightcoral; */
+    height: 83px;
+    overflow: hidden;
+  }
+
+  .svg-container svg {
+    display: block;
+    width: 14.5vh;
+  }
+
+  .nav-part2 {
+    /* background-color: lightblue; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4vw;
+    /* padding: .5vw 0vw; */
+  }
+
+  .nav-part2 .nav-links {
+    display: none;
+  }
+
+  .nav-part2 .nav-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15vw;
+    background-color: #fff;
+    padding: 7px 24px;
+    border-radius: 50px;
+  }
+
+  .nav-part2 .nav-icons i {
+    font-size: 4.5vw;
+    font-weight: 100;
+  }
+
+  /* Page 1 */
+  #page1 {
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    padding: 0vw 4vw;
+    padding-top: 35vh;
+  }
+
+  #page1 h1 {
+    font-size: 15vw;
+    text-transform: uppercase;
+    font-family: futura;
+    font-weight: 900;
+    line-height: 13.5vw;
+    letter-spacing: -3px;
+  }
+
+  .video-container {
+    width: 100%;
+    height: 40vh;
+    position: relative;
+    margin-top: 3.5vw;
+  }
+
+  .video-container .play {
+    width: 20vw;
+    height: 20vw;
+    font-size: 4.5vw;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); 
+    scale: 1;
+    opacity: 1;
+    font-weight: 900;
+  }
+
+
+  /* Page 2 */
+  #page2 {
+    flex-direction: column;
+    padding: 0vw 4vw;
+    padding-top: 3vw;
+  }
+
+  #page2 .elem {
+    width: 100%;
+  }
+
+  #page2 .elem .info {
+    width: 80%;
+    height: 8.5vh;
+    padding: 0vw 7vw;
+  }
+
+  #page2 .elem .info .dot {
+    width: 6px;
+    height: 6px;
+  }
+
+  #page2 .elem .info h5 {
+    font-size: 3vw;
+  }
+
+
+  /* Page 3 */
+  #page3 {
+    min-height: 100vh;
+  }
+
+  .card {
+    height: 100%;
+    width: 50%;
+    padding: 2vw;
+  }
+
+  .card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .circle {
+    width: 30vw;
+    height: 30vw;
+  }
+}
